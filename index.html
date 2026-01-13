@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vaishnavi Kulkarni | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+
+<body>
+  <!-- Page Transition Curtain -->
+  <div class="page-transition">
+    <div class="page-transition-curtain"></div>
+    <div class="page-transition-curtain"></div>
+    <div class="page-transition-curtain"></div>
+    <div class="page-transition-curtain"></div>
+    <div class="page-transition-curtain"></div>
+  </div>
+
+  <!-- Neural Network Background -->
+  <canvas id="neural-canvas"></canvas>
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress"></div>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="logo">Portfolio</div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero / Home -->
+  <section id="home" class="hero">
+    <div class="hero-inner">
+      <div class="hero-text">
+        <h1 class="reveal reveal-up">Hi, I'm Vaishnavi Kulkarni</h1>
+        <h2><span id="typing"></span></h2>
+        <p class="reveal reveal-up">
+          Exploring technology, learning every day, building for the future.
+        </p>
+        <div class="hero-buttons reveal reveal-up">
+          <a href="#projects" class="btn primary">View Projects</a>
+          <a href="#contact" class="btn secondary">Contact Me</a>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal reveal-right">
+        <div class="cube-container">
+          <div class="cube">
+            <div class="face front"></div>
+            <div class="face back"></div>
+            <div class="face right"></div>
+            <div class="face left"></div>
+            <div class="face top"></div>
+            <div class="face bottom"></div>
+          </div>
+          <div class="cube-shadow"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section bg-surface reveal reveal-left">
+    <h2 class="section-title">About Me</h2>
+    <div class="section-content about-content panel-tilt">
+      <div class="about-text">
+        <p>
+          I am an AI & Data Science student with a diploma background in Information Technology,
+          which has helped me develop a strong understanding of core computing concepts.
+        </p>
+        <p>
+          I am interested in artificial intelligence, data analysis, and web technologies,
+          and I enjoy working on hands-on projects that turn ideas into meaningful solutions.
+        </p>
+      </div>
+      <div class="about-details">
+        <ul>
+          <li><strong>Location:</strong> Nashik, India</li>
+          <li><strong>Interests:</strong> AI, ML, Web Dev, DBMS, Networks</li>
+          <li><strong>Looking for:</strong> Internships / research / projects</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="section reveal reveal-up">
+    <h2 class="section-title">Skills</h2>
+    <div class="section-content skills-grid">
+      <div class="skill-card">
+        <h3>Programming Languages</h3>
+        <p>Python, C/C++, HTML, CSS</p>
+      </div>
+      <div class="skill-card">
+        <h3>Web Development</h3>
+        <p>HTML, CSS, JavaScript(basics), PHP(basics), Bootstrap, Responsive Design</p>
+      </div>
+      <div class="skill-card">
+        <h3>AI & Data</h3>
+        <p>NumPy, pandas, scikit-learn, basic ML models</p>
+      </div>
+      <div class="skill-card">
+        <h3>Databases & Tools</h3>
+        <p>SQL, DBMS, Git, GitHub, VS Code, Power BI</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="section reveal reveal-right">
+    <h2 class="section-title">Projects</h2>
+    <div class="section-content card-grid">
+      <!-- Project 1 -->
+      <article class="card">
+        <h3>Captionopedia</h3>
+        <p>
+          An AI-powered caption generation platform that creates social media captions
+          based on user-uploaded images across multiple categories and languages.
+        </p>
+        <ul>
+          <li>Tech: HTML, CSS, JavaScript, PHP, Gemini API</li>
+          <li>Role: Designed the concept, implemented backend logic, and integrated AI-based caption generation.</li>
+        </ul>
+        <div class="card-links">
+          <a href="#" target="_blank">Live Demo</a>
+          <a href="#" target="_blank">GitHub</a>
+        </div>
+      </article>
+
+      <!-- Project 2 -->
+      <article class="card">
+        <h3>Project Organizer</h3>
+        <p>
+          A web-based project management tool that allows users to add, edit, view,
+          and delete project details using a database-driven approach.
+
+        </p>
+        <ul>
+          <li>Tech: PHP, MySQL, HTML, CSS</li>
+          <li>Role: Developed CRUD functionality and designed the database structure.</li>
+        </ul>
+        <div class="card-links">
+          <a href="#" target="_blank">Live Demo</a>
+          <a href="#" target="_blank">GitHub</a>
+        </div>
+      </article>
+
+      <!-- Project 3 -->
+      <article class="card">
+        <h3>Student Attendance Management System</h3>
+        <p>
+          A database-driven web application that digitizes attendance tracking
+          for students, ensuring accuracy and easy record management.
+        </p>
+        <ul>
+          <li>Tech: PHP, MySQL, HTML, CSS</li>
+          <li>Role: Designed database schema and implemented attendance CRUD operations.</li>
+        </ul>
+        <div class="card-links">
+          <a href="#" target="_blank">Live Demo</a>
+          <a href="#" target="_blank">GitHub</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <!-- <section id="experience" class="section bg-light reveal reveal-left">
+    <h2 class="section-title">Experience</h2>
+    <div class="section-content timeline">
+      <article class="timeline-item">
+        <h3>Role / Internship Title</h3>
+        <span class="timeline-meta">Company / Organization · 202X – 202X</span>
+        <ul>
+          <li>Worked on XYZ tasks and contributed to ABC features.</li>
+          <li>Used technologies such as Python, SQL, or web stack.</li>
+        </ul>
+      </article>
+
+      <article class="timeline-item">
+        <h3>Hackathon / Major Project</h3>
+        <span class="timeline-meta">Event / College · 202X</span>
+        <ul>
+          <li>Built a solution for a real‑world problem with a team.</li>
+          <li>Focused on AI/ML, web app, or data analysis.</li>
+        </ul>
+      </article>
+    </div>
+  </section> -->
+
+  <!-- Education -->
+  <section id="education" class="section reveal reveal-right">
+    <h2 class="section-title">Education</h2>
+    <div class="section-content timeline">
+      <article class="timeline-item">
+        <h3>Bachelor of Engineering in Artificial Intelligence and Data Science</h3>
+        <p>Savitribai Phule Pune University (SPPU)</p>
+        <span class="timeline-meta">2023 – Present</span>
+        <ul>
+          <li>Core subjects: AI, Machine Learning, DBMS, Statistics, Data Structures</li>
+          <li>Focused on practical learning and project-based development</li>
+        </ul>
+      </article>
+
+      <div class="section-content timeline">
+        <article class="timeline-item">
+          <h3>Diploma in Information Technology</h3>
+          <p>Maharashtra State Board of Technical Education (MSBTE)</p>
+          <span class="timeline-meta">2020 – 2023(Completed)</span>
+          <ul>
+            <li>Built a strong foundation in programming and web technologies</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section bg-light reveal reveal-up">
+    <h2 class="section-title">Contact</h2>
+    <div class="section-content contact-grid panel-tilt">
+      <div class="contact-copy">
+        <p>
+          Feel free to reach out for project discussions, learning opportunities,
+          collaborations, or general queries. I’m always open to connecting and learning.
+        </p>
+        <ul class="contact-info">
+          <li><strong>Email:</strong> vaishnavick05@gmail.com</li>
+          <li><strong>LinkedIn:</strong> <a
+              href="https://www.linkedin.com/in/vaishnavi-kulkarni-a5232a2a9?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+              target="_blank">linkedin.com/in/Vaishnavi-Kulkarni</a></li>
+          <li><strong>GitHub:</strong> <a href="https://github.com/Vaishnavi12102005"
+              target="_blank">github.com/Vaishnavi12102005</a></li>
+        </ul>
+      </div>
+      <form class="contact-form">
+        <label>
+          Name
+          <input type="text" name="name" placeholder="Your name" required />
+        </label>
+        <label>
+          Email
+          <input type="email" name="email" placeholder="Your email" required />
+        </label>
+        <label>
+          Message
+          <textarea name="message" rows="4" placeholder="Your message" required></textarea>
+        </label>
+        <!-- This form is front-end only; to actually send messages you need backend or a service -->
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <<footer class="footer">
+    <p>© <span id="year"></span> Vaishnavi Kulkarni. All rights reserved.</p>
+    </footer>
+
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
